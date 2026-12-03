@@ -16,4 +16,4 @@
 | [results](results/) | 已有结果、听审记录与待填表 |
 | [audio](audio/) | 按实验批次和样本组归档的音频 |
 
-当前交接为 [仙狐声线 Stage 3 · P2.2](handoff/fox-zh-stage3-p2.2.md)。to-gpt/ 和 from-gpt/ 可用于临时交换，正式资料归入上述目录。
+当前交接为 [仙狐声线 Stage 3 · P2.3](handoff/fox-zh-stage3-p2.3.md)，前一轮见 [P2.2 交接](handoff/fox-zh-stage3-p2.2.md)。to-gpt/ 和 from-gpt/ 可用于临时交换，正式资料归入上述目录。

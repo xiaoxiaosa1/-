@@ -1,0 +1,10 @@
+﻿文件,起秒,止秒,Whisper定位线索,人工复核状态
+T2_N2_seed44.wav,14.38,20.78,再次出现「有没有一起去听音乐……今天晚上我们一起去听」,待听证
+T3_N1_seed43.wav,0,6.06,识别到英文提示片段 natural conversational Mandarin 和 warm gentle and relaxed everyday tone,待听证
+T3_N1_seed43.wav,8.16,13.42,识别到两段 Keep the phrasing 相关英文,待听证
+T4_N2_seed45.wav,0,4.74,识别到「我还以为」后接英文 as a native speaker of standard Mandarin,待听证
+T4_N3_seed43.wav,4.14,10.42,识别到 lightly surprised tone 和 Keep the phrasing and ending natural,待听证
+T2_N2_seed45.wav,2.06,2.66,局部候选「音乐」被识别为「医院」；精确字级参考 asr_timestamps.csv,待听证
+
+T2_N2_seed44.wav,18.72,19.59,Vosk 再次识别「今天晚上」；Whisper 约 14.38–20.78 秒也识别重复台词,双 ASR 提示复读；待听证
+T2_N2_seed45.wav,1.98,2.43,Vosk 也把「音乐」识别成「医院」；Whisper 为 2.06–2.66 秒,双 ASR 同词错识候选；待听证
