@@ -1,0 +1,46 @@
+﻿file,engine,begin_seconds,end_seconds,transcript,candidate,human_review
+T2_N2_seed43_en.wav,vosk,0.24,20.04,今天晚上 我们 一起去 听音乐 看看 那边 有没有 好看 的 风景 啊 着 平开 吗 可 的 恳请 听 大 里边 有没有 好看 的 风景 开颜 愁 在 其 可 是 今天晚上 轻轻 其 听听 演 糖 亲切 今天晚上 我们 一起去 听音乐,重复台词片段,待复核
+T2_N2_seed44_en.wav,vosk,0.3,20.16,今天晚上 我们 一起去 听 医院 看看 那边 有没有 好看 的 风景 和 拿出 蓝色 有 次 这次 艾斯 道 疯子 而 的 拍手 从 发出 四 屁 啊 的 一边 答 和 一 而 死 而 来 吗 有 没 一起去 听音乐 看看 那边 有没有 好看 的 风景 今天晚上 我们 一起,重复台词片段,待复核
+T2_N2_seed44_zh.wav,vosk,4.62,20.70097,说话 声母 和 韵母 要 清晰 词汇 声调 和 连读 便 掉 要 自然 中 因 和 停顿 也 要 自然 今天晚上 我们 一起去 听音乐 看看 那边 有没有 好看 的 风景 今天晚上 我们 一起去 听,中文提示片段；重复台词片段,待复核
+T2_N2_seed45_zh.wav,vosk,0.39,20.16,将 一 标准 普通话 为 母语 的 人 一样 说话 声母 和 韵母 要 亲戚 词汇 声调 和 连读 便 掉 要 自然 中 和 停顿 也 要 自然 今天晚上 我们 一起去 听音乐 看看 那边 我们 一起去 听音乐 看看 那,中文提示片段；重复台词片段,待复核
+T3_N1_seed43_zh.wav,vosk,0.15,10.92,请 用 自然 的 口语 普通话 说话 语气 温暖 心轴 放松 想 平时 聊天 一样 断句 和 去 为 语调 有 自然 我 去 为 语调 要 自然,中文提示片段,待复核
+T3_N1_seed44_en.wav,vosk,0.18,7.08,你 先 别 着急 等 我 把 这 件 事情 慢慢 说清楚 等 我 把 这 件 事情 慢慢 说清楚 重视,重复台词片段,待复核
+T3_N1_seed44_zh.wav,vosk,0.03,6.69,请 用 自然 的 口语 普通话 说话 语气 温暖 轻柔 放松,中文提示片段,待复核
+T3_N1_seed45_zh.wav,vosk,0.18,15.18,我 啊 这 请 天晴 用 自然 的 口语 普通话 说话 语气 温暖 轻柔 放松 像 平时 聊天 一样 断句 何惧 为 语调 要 自然 你 先 别 着急 等 我 把 这件事,中文提示片段,待复核
+T3_N2_seed43_zh.wav,vosk,0.24,14.97,真理 的 像 以 标准 普通话 为 母语 的 人 一样 说话 声母 和 韵母 要 清晰 只 会 声调 和 连读 便 掉 要 自然 中 和 停顿 也 要 自然 你 先 别 着急 等 我 把 这 件 事情 此前 祥和 自然,中文提示片段,待复核
+T3_N2_seed44_zh.wav,vosk,0.03,15.09,请 向 以 标准 普通话 为 母语 的 人 一样 说话 声母 和 韵母 要 清晰 词汇 声调 和 连读 便 掉 要 自然 正 因 和 停顿 也 要 自然 要 自然 在 香 盗 洞 事情 不成 炖 也 要 自然,中文提示片段,待复核
+T3_N2_seed45_zh.wav,vosk,0.21,15.149999,请 向 一 标准 普通话 为 母语 的 人 一样 说话 声母 和 韵母 要 清晰 词汇 声调 和 连读 便 掉 要 自然 中 和 停顿 也 要 自然 你 先 别 着急 等 我 把,中文提示片段,待复核
+T3_N3_seed43_zh.wav,vosk,0.12,9.96,请 用 自然 的 口语 普通话 说话 语气 温暖 轻快 大 一点 俏皮 的 惊讶 断句 何惧 为 小 姨 但 一 和 纪委 语调 要 自然,中文提示片段,待复核
+T3_N3_seed44_en.wav,vosk,0.21,15.18,你 先 别 着急 等 我 把 这 件 事情 慢慢 说清楚 一 在 李飞 也 二 其实 以 事情 慢慢 说清楚 屁屁 建成 大 选材 实景 台 神态 事情 吧 也 启示 屁 盐 拆分 开始,重复台词片段,待复核
+T3_N3_seed45_zh.wav,vosk,0.03,11.37,请 用 自然 的 口语 普通话 说话 语气 温暖 勤快 大 一点 俏皮 的 惊讶 断句 和 去 为 语调 要 自然 俏皮 的 惊讶 断句 和 趣味 与 要 自然,中文提示片段,待复核
+T4_N2_seed43_zh.wav,vosk,0.21,20.1,近期 像 一 标准 普通话 为 母语 的 人 一样 说话 声母 和 韵母 要 清晰 词汇 声调 和 连读 便 掉 要 自然 中 和 停顿 也 要 自然 我 还以为 你 今天 不会 回来 了 呢 没想到 这么 早就 见到 你 了 没 捡到 经 便 到 和 连读 便 掉,中文提示片段,待复核
+T4_N2_seed44_zh.wav,vosk,0.24,20.16,执勤 像 以 标准 普通话 为 母语 的 人 一样 疫情 别 急 情态 进 五 他 不 哇 为 母语 的 人 一样 说话 声母 和 韵母 要 清晰 词汇 声调 可 连读 便 掉 要 自然,中文提示片段,待复核
+T4_N2_seed45_zh.wav,vosk,0.24,20.16,请 请 请 向 以 标准 普通话 为 母语 的 人 一样 说话 声母 和 韵母 要 清晰 且 只 会 声调 和 连读 便 掉 要 自然 重音 和 停顿 也 要 自然 酒 因 是 停顿 也 要 自然 我 还以为 你 今天 不会 回来 了 罢,中文提示片段,待复核
+T4_N3_seed43_zh.wav,vosk,0.21,16.74,我 还以为 你 今天 不会 回来 了 那 没想到 这么 早就 见到 你 了 还 养 到 正步 与 掉 禁 想到 不完 住 与 极大 去 以 今天 不 回来 的 的 我 还以为 你 今天 不会 回来 了 的 我 还以为 你 今天 不会 回来 了 呢,重复台词片段,待复核
+T4_N3_seed43_zh.wav,vosk,17.28,20.55,没想到 这么 早就 见到 你 了 能 想到,重复台词片段,待复核
+T4_N3_seed45_zh.wav,vosk,0.15,19.92,请 海洋 自然 的 口语 普通话 说话 语气 温暖 轻快 大 一点 俏皮 的 惊讶 断句 何惧 为 语调 要 自然 俏皮 的 惊讶 断句 何惧 为 掉 要 自然 我 还以为 你 今天,中文提示片段,待复核
+T2_N2_seed44_en.wav,whisper,4.3,5.7,Apo拿出Lens,英文或异常转写,待复核
+T2_N2_seed44_en.wav,whisper,5.7,9.14,要刺Js s刀瘋子而來Pasho,英文或异常转写,待复核
+T2_N2_seed44_en.wav,whisper,12.16,14.38,E rs rlma,英文或异常转写,待复核
+T3_N1_seed43_en.wav,whisper,0.0,3.06,The fake in natural conversational Mandarin,英文或异常转写,待复核
+T3_N1_seed43_en.wav,whisper,3.06,6.06,With a warm gentle and relaxed everyday tone,英文或异常转写,待复核
+T3_N1_seed43_en.wav,whisper,8.16,11.08,Keep the phrasing in relaxed everyday tone,英文或异常转写,待复核
+T3_N1_seed43_en.wav,whisper,11.08,13.5,Keep the phrasing in ending natural,英文或异常转写,待复核
+T3_N1_seed44_zh.wav,whisper,0.0,7.04,"请用自然的口语,普通话,说话,语气温暖,轻柔,放松。",中文提示片段,待复核
+T3_N1_seed44_zh.wav,whisper,7.5,12.76,"像平时聊天一样,断句和句尾,语调,要自然。",中文提示片段,待复核
+T3_N2_seed44_en.wav,whisper,3.46,6.24,Keep on Taddle 可疲哀是,英文或异常转写,待复核
+T3_N2_seed45_en.wav,whisper,0.0,9.24,字字字 I E I D P字 D H O字 P E P,英文或异常转写,待复核
+T3_N2_seed45_en.wav,whisper,9.24,15.18,死 I D T P I字 字 P S N A,英文或异常转写,待复核
+T3_N3_seed44_en.wav,whisper,7.7,9.68,"Ki Pi Pi,見成代",英文或异常转写,待复核
+T3_N3_seed44_en.wav,whisper,9.68,14.72,"現才時景Tyson太失情罷,言即時Pi,言Chyson",英文或异常转写,待复核
+T3_N3_seed44_en.wav,whisper,14.72,15.18,Tyson,英文或异常转写,待复核
+T3_N3_seed45_en.wav,whisper,4.42,7.6,Light and Playfully 斯炮西丑一只,英文或异常转写,待复核
+T4_N2_seed45_en.wav,whisper,0.0,4.74,"我還以為, as a native speaker of standard Mandarin,",英文或异常转写,待复核
+T4_N2_seed45_en.wav,whisper,5.12,8.42,"Kibi initial, mission, to speak,",英文或异常转写,待复核
+T4_N2_seed45_en.wav,whisper,8.9,11.74,"ka, balkary, and to assert,",英文或异常转写,待复核
+T4_N2_seed45_en.wav,whisper,12.32,15.54,"他保, to pee, worship, war,",英文或异常转写,待复核
+T4_N2_seed45_en.wav,whisper,16.02,20.78,"it's, be, 第十,地,逼,刀,他……",英文或异常转写,待复核
+T4_N3_seed43_en.wav,whisper,0.0,4.1,我還以為你今天不會sational mandarin with a worm,英文或异常转写,待复核
+T4_N3_seed43_en.wav,whisper,4.1,7.34,Light and playfully surprised tone,英文或异常转写,待复核
+T4_N3_seed43_en.wav,whisper,7.96,10.42,Keep the phrasing and ending natural,英文或异常转写,待复核
+T4_N3_seed43_en.wav,whisper,10.42,12.8,Dumb high la pre ma,英文或异常转写,待复核
