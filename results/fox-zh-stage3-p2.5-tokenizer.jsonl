@@ -1,0 +1,12 @@
+{"t": 2, "n": "N2", "group": "prompts", "text_tokens": 26, "target_markers": 0, "prompt_tokens": 36, "prompt_markers": 1, "prompt_tail": 151646, "cap": 520}
+{"t": 2, "n": "N2", "group": "zh", "text_tokens": 26, "target_markers": 0, "prompt_tokens": 51, "prompt_markers": 1, "prompt_tail": 151646, "cap": 520}
+{"t": 3, "n": "N1", "group": "prompts", "text_tokens": 19, "target_markers": 0, "prompt_tokens": 25, "prompt_markers": 1, "prompt_tail": 151646, "cap": 380}
+{"t": 3, "n": "N1", "group": "zh", "text_tokens": 19, "target_markers": 0, "prompt_tokens": 44, "prompt_markers": 1, "prompt_tail": 151646, "cap": 380}
+{"t": 3, "n": "N2", "group": "prompts", "text_tokens": 19, "target_markers": 0, "prompt_tokens": 36, "prompt_markers": 1, "prompt_tail": 151646, "cap": 380}
+{"t": 3, "n": "N2", "group": "zh", "text_tokens": 19, "target_markers": 0, "prompt_tokens": 51, "prompt_markers": 1, "prompt_tail": 151646, "cap": 380}
+{"t": 3, "n": "N3", "group": "prompts", "text_tokens": 19, "target_markers": 0, "prompt_tokens": 26, "prompt_markers": 1, "prompt_tail": 151646, "cap": 380}
+{"t": 3, "n": "N3", "group": "zh", "text_tokens": 19, "target_markers": 0, "prompt_tokens": 41, "prompt_markers": 1, "prompt_tail": 151646, "cap": 380}
+{"t": 4, "n": "N2", "group": "prompts", "text_tokens": 26, "target_markers": 0, "prompt_tokens": 36, "prompt_markers": 1, "prompt_tail": 151646, "cap": 520}
+{"t": 4, "n": "N2", "group": "zh", "text_tokens": 26, "target_markers": 0, "prompt_tokens": 51, "prompt_markers": 1, "prompt_tail": 151646, "cap": 520}
+{"t": 4, "n": "N3", "group": "prompts", "text_tokens": 26, "target_markers": 0, "prompt_tokens": 26, "prompt_markers": 1, "prompt_tail": 151646, "cap": 520}
+{"t": 4, "n": "N3", "group": "zh", "text_tokens": 26, "target_markers": 0, "prompt_tokens": 41, "prompt_markers": 1, "prompt_tail": 151646, "cap": 520}
